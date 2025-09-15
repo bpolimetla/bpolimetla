@@ -1,3 +1,4 @@
+<img src="banner-bhavani.png" alt="banner-image" style="margin-bottom:10px"/>
 <!-- Profile README for bpolimetla -->
 <h1 align="center">Hi, I'm Bhavani Polimetla 👋</h1>
 <p align="center">
